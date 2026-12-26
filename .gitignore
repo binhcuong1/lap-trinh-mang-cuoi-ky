@@ -1,0 +1,19 @@
+# Maven / Java build
+target/
+*.class
+
+# IDE / OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+nbproject/private/
+nb-configuration.xml
+nbactions.xml
+
+# Generated demo files
+output/
+employee.csv
+server_log.txt
+*.log
